@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\csrepos\\LibraryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\crudlivrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:crudlivrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\crudlivrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:crudlivrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\crudauteurwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:crudauteurwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|d:\\csrepos\\libraryapp\\crudauteurwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25661426-B7B1-4D3E-9A5D-BCA37E812C5A}|LibraryApp.csproj|solutionrelative:crudauteurwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAA5wDUAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T19:49:33.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudLivreWindow.xaml.cs",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\CrudLivreWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CrudLivreWindow.xaml.cs",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\CrudLivreWindow.xaml.cs",
+              "RelativeToolTip": "CrudLivreWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:23:46.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T19:49:39.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrudLivreWindow.xaml",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\CrudLivreWindow.xaml",
+              "RelativeDocumentMoniker": "CrudLivreWindow.xaml",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\CrudLivreWindow.xaml",
+              "RelativeToolTip": "CrudLivreWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T20:23:07.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CrudAuteurWindow.xaml",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\CrudAuteurWindow.xaml",
+              "RelativeDocumentMoniker": "CrudAuteurWindow.xaml",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\CrudAuteurWindow.xaml",
+              "RelativeToolTip": "CrudAuteurWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T20:14:52.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrudAuteurWindow.xaml.cs",
+              "DocumentMoniker": "D:\\csrepos\\LibraryApp\\CrudAuteurWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CrudAuteurWindow.xaml.cs",
+              "ToolTip": "D:\\csrepos\\LibraryApp\\CrudAuteurWindow.xaml.cs",
+              "RelativeToolTip": "CrudAuteurWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:15:46.521Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
